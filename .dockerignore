@@ -1,0 +1,35 @@
+# Environments
+venv/
+.env
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
+
+# Git
+.git
+.gitignore
+
+# Project-specific large files
+downloaded_files/
+debug_*.py
+bot.py

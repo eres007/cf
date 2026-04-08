@@ -1,0 +1,221 @@
+{
+  "status": 200,
+  "time": 4.706602573394775,
+  "body_type": "<class 'bytes'>",
+  "body_start": "<!DOCTYPE html><html class=\" cors history json svg es6object promises cssgradients fontface csstrans",
+  "cookies_type": "<class 'tuple'>",
+  "cookies_val": [
+    {
+      "name": "events_distinct_id",
+      "value": "17bde288-3ed6-46bc-b2d9-267060598803",
+      "domain": "www.g2.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "amplitude_session",
+      "value": "1775325784771",
+      "domain": "www.g2.com",
+      "path": "/",
+      "expires": 1775327588.239697,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_g2_session_id",
+      "value": "032efe2c0b52c0764106156c1a26d29b",
+      "domain": ".g2.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "osano_consentmanager_uuid",
+      "value": "6c7cc950-d04e-490d-b5fb-e3bdd5db8044",
+      "domain": ".g2.com",
+      "path": "/",
+      "expires": 1806861787.026935,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "osano_consentmanager",
+      "value": "Wc4XdhU5pJSUdW_yyelR-pt61nspgOH-GXz7PRBK8iAgnz0W3Vb1NBvtm-9ZrFtoNK9yUklQnNMYk1gVi8Hwtvh11YZnKz3x2Zuo6RIBeQqXQzuzkXk6GuBCWUtwOlM7PW8wLJpB6qUT17QBoskASCpSoHKZrAxd-fHWBpUdGUuX-rPFIZeVc0ykFLArbyoqoKSxaqEEbZHv5OmR4iGafTToai7rpY7AG3syjiK2koMQHJhleqHdia6cM9WO0ibEOFUUMIYSHBnSyQijxqVFj_E_GlC9t9QTQ6AuBXjH557SVBsRiQdcnfxPUJVB46Lh5ZybfCSqfUc=",
+      "domain": ".g2.com",
+      "path": "/",
+      "expires": 1806861787.027211,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_sp_ses.6c8b",
+      "value": "*",
+      "domain": ".g2.com",
+      "path": "/",
+      "expires": 1775327587,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "datadome",
+      "value": "jbFJqkqkmEFxan~yx6mu6y8hNFoOI7My8fFE~4PHJeOc4YAeyJran81CFlIlZbYybPWP5IfIqRuc2U6QuVKz1Rxgw~mcFlEvgQkh8cPa0QYo5HDFcN1j34jN~qDkl4tG",
+      "domain": ".g2.com",
+      "path": "/",
+      "expires": 1806861787.624518,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_MFZ5NDXZ5F",
+      "value": "GS2.1.s1775325787$o1$g0$t1775325787$j60$l0$h0",
+      "domain": ".g2.com",
+      "path": "/",
+      "expires": 1809885787.655257,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gcl_au",
+      "value": "1.1.2104354957.1775325788",
+      "domain": ".g2.com",
+      "path": "/",
+      "expires": 1783101787,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_sp_id.6c8b",
+      "value": "965b44d2-cb78-4661-ae1c-33814a2db829.1775325788.1.1775325788..facc2a1a-57d0-496f-bbaf-e4ad92cb7159..b02920b1-ab22-4bcc-bf67-ba64e8fca91e.1775325787699.1",
+      "domain": ".g2.com",
+      "path": "/",
+      "expires": 1809885787.69985,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AMP_647844faf7",
+      "value": "JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjI1OTA1NWI2MC01M2EyLTQ5MmMtOGU4Yy1mM2E2ODcwZjY3MWYlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjI5NjViNDRkMi1jYjc4LTQ2NjEtYWUxYy0zMzgxNGEyZGI4MjklMjIlMkMlMjJvcHRPdXQlMjIlM0FmYWxzZSU3RA==",
+      "domain": ".g2.com",
+      "path": "/",
+      "expires": 1806861788,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cf_clearance",
+      "value": "Gw7YnxwopUa8ubtnJL4.Z.TsABJ9NPqpwCSYEcRWivE-1775325787-1.2.1.1-aOYadm7OPaDVO_4kPIJQX54D5TJfUbNUAbEbLKYcWmwHzo2uDtGjeYGnOA4D5FXN17vIsfpE_lgtSc5Hpu.1POuky9hVFOQCO.aHml64IWX52Awz2LFNGIHsVtpY2tkjLuJ9e56hKTCTNw8N_1FcZ2IS22T1GvbJoLq5IImCCW_VQESCzv9HbzauT9q5PL6qWbDluOoUzOb9xsO8ZX.wGNSzLnGWUPIDgQkBKabNOkIjI67SLI3uacsW2YeTgNW3y31SrLho8bawec55uLzf30ouhn3ic7h6wVvn.GZrTVzxAfkkvPlueVKd1tuUs9fwN2_WSTQtruQlIhwG0zYQdA",
+      "domain": ".g2.com",
+      "path": "/",
+      "expires": 1806861788.080913,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://g2.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "__cf_bm",
+      "value": "c9_gbFVoMZhh9elI81h7he7PW0nbysmbu0JQb_bZong-1775325787.250861-1.0.1.1-7SkYNqdI0KDl5P_.HrwE80__hQGcZ7x3Q.8.eQ_vDqil.iq7vvOl2mWf4HxTuJb9iK9ZoD2fnU_EeYjDOVO8xjheWH8.3sdyTGHR_3DwyLqTVo7cv37BTksYK6TbJQpL",
+      "domain": ".g2.com",
+      "path": "/",
+      "expires": 1775327588.080969,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "test_cookie",
+      "value": "CheckForPermission",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1775326688.144756,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "zfm_usr_sess_ck_id",
+      "value": "npv78wr6ubs1775325788233",
+      "domain": "www.g2.com",
+      "path": "/",
+      "expires": 1775327588,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "zfm_cnt_ck_id",
+      "value": "uj2rj669pe1775325788234",
+      "domain": "www.g2.com",
+      "path": "/",
+      "expires": 1806861788,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.2.612336181.1775325788",
+      "domain": ".g2.com",
+      "path": "/",
+      "expires": 1809885788.293289,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gid",
+      "value": "GA1.2.223853934.1775325788",
+      "domain": ".g2.com",
+      "path": "/",
+      "expires": 1775412188,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gat",
+      "value": "1",
+      "domain": ".g2.com",
+      "path": "/",
+      "expires": 1775325848,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sp",
+      "value": "7984d304-98b0-4beb-a55e-548a55fdc2b2",
+      "domain": ".g2.com",
+      "path": "/",
+      "expires": 1806861788.616713,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "g_state",
+      "value": "{\"i_l\":0,\"i_ll\":1775325788870,\"i_b\":\"GBEErQmY5PiTZB+ow7wGbOv1EUiO6NTLAuyfBWiM+mo\",\"i_e\":{\"enable_itp_optimization\":0}}",
+      "domain": "www.g2.com",
+      "path": "/",
+      "expires": 1790877788,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ]
+}
